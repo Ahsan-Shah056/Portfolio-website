@@ -1,0 +1,283 @@
+/* Basic settings aur website ke main colors */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #111111; color: #F0F0F0; line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(#262626 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+/* light colors non-important text ke liye */
+.text-muted {
+    color: #888888; }
+
+.text-dark {
+    color: #555555; }
+
+/* Sab links ka default style  */
+a {
+    color: #F0F0F0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* Upar wale navigation bar ki styling */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #262626; font-size: 0.95rem;
+}
+
+nav .nav-left, nav .nav-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav .nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+nav .nav-links a {
+    color: #888888;
+}
+
+/* jb page currently open ho uska link white hp jayee */
+nav .nav-links a:hover, nav .nav-links a.active {
+    color: #F0F0F0;
+}
+
+/* main hero section jahan intro aur background pattern hai */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 5%;
+    
+    background-image: radial-gradient(#262626 1px, transparent 1px);
+    background-size: 24px 24px;
+}                               
+
+/*  profile picture ko round shape me show krne ke liye */
+.hero .profile-small {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 1px solid #333;
+}
+
+.hero .greeting {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #888888;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.hero .headline {
+    font-size: 4.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    max-width: 900px;
+    margin-bottom: 40px;
+}
+
+.hero .headline span.darker {
+    color: #555555; }
+
+/* Button ki shapeand style etc ki setting */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: #F0F0F0;
+    border: 1px solid #333333; padding: 12px 28px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #1a1a1a;
+    border-color: #555;
+}
+
+/*  logos ko center karna aur black & white effect dikhana */
+.social-proof {
+    padding: 60px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #262626;
+    opacity: 0.6;
+    filter: grayscale(100%);
+}
+
+.social-proof img {
+    height: 30px;
+    object-fit: contain;
+}
+
+
+.container {
+    padding: 80px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Grid ke andar wale boxes  ka design aur animation */
+.card-minimal {
+    border: 1px solid #222222; padding: 30px;
+    border-radius: 12px;
+    background: #161616;
+    transition: border-color 0.3s ease;
+}
+
+.card-minimal:hover {
+    border-color: #333333;
+}
+
+.card-minimal-icon {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.card-minimal h3 {
+    font-size: 1.2rem;
+    color: #F0F0F0;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.card-minimal p {
+    color: #888888;
+    font-size: 0.95rem;
+}
+
+/* Profile image aur lists waghera */
+.profile-large {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 30px;
+    border: 1px solid #333;
+}
+
+ul.clean-list {
+    list-style: none;
+}
+
+ul.clean-list li {
+    padding: 15px 0;
+    border-bottom: 1px solid #222;
+    color: #888;
+}
+
+ul.clean-list li strong {
+    color: #F0F0F0;
+}
+
+.contact-form div {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Contact form ke text fields ki styling */
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    background: transparent;
+    border: 1px solid #333;
+    padding: 15px;
+    border-radius: 8px;
+    color: #F0F0F0;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: #666;
+}
+
+/* Page ke footer ki styling */
+footer {
+    text-align: center;
+    padding: 80px 5% 40px 5%;
+    border-top: 1px solid #262626;
+    margin-top: 60px;
+}
+
+.footer-cta {
+    margin-bottom: 60px;
+}
+
+.footer-cta h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+/* Mobile aur tablets pe site ko responsive krne kelie*/
+@media (max-width: 1024px) {
+    .hero .headline { font-size: 3.5rem; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+    nav { flex-direction: column; gap: 15px; }
+    nav .nav-links { flex-wrap: wrap; justify-content: center; }
+    
+    .hero { padding: 80px 5%; }
+    .hero .headline { font-size: 2.5rem; }
+    .grid-4, .grid-2 { grid-template-columns: 1fr; }
+    .footer-cta h2 { font-size: 2rem; }
+}
